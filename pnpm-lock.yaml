@@ -100,8 +100,8 @@ importers:
         specifier: ^0.5.8
         version: 0.5.8(eslint@9.33.0(jiti@2.7.0)(supports-color@10.2.2))
       eslint-plugin-storybook:
-        specifier: ^10.6.10
-        version: 10.6.10(eslint@9.33.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
+        specifier: ^11.0.1
+        version: 11.0.1(eslint@9.33.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
       favicons:
         specifier: ^7.3.1
         version: 7.3.1(@types/node@26.6.11)
@@ -2463,8 +2463,8 @@ packages:
     peerDependencies:
       eslint: ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7
 
-  eslint-plugin-storybook@10.6.10:
-    resolution: {integrity: sha512-qjUJxgDPsQB6pWjIkJWzmJQiIF6mSyHiz/HX0tAAso/Cu9S/6NFJdEv8YhqWsSZZw2Vj2mxAbf/xD2YALSGRQw==}
+  eslint-plugin-storybook@11.0.1:
+    resolution: {integrity: sha512-SPCPRU+lKgH+VQT/DuWgZNZrEF0pXAdfODYxNz6XEoiqdXx9/5slYi37gjjz2eCqUnEBArqiZ+Vz6A7r1a5sYw==}
     peerDependencies:
       eslint: '>=8'
 
@@ -6128,7 +6128,7 @@ snapshots:
       string.prototype.matchall: 4.0.12
       string.prototype.repeat: 1.0.0
 
-  eslint-plugin-storybook@10.6.10(eslint@9.33.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3):
+  eslint-plugin-storybook@11.0.1(eslint@9.33.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3):
     dependencies:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/utils': 8.74.0(eslint@9.33.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
